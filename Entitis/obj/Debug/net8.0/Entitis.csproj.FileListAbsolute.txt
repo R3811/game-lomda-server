@@ -1,0 +1,12 @@
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\bin\Debug\net8.0\Entitis.deps.json
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\bin\Debug\net8.0\Entitis.dll
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\bin\Debug\net8.0\Entitis.pdb
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.AssemblyInfo.cs
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.dll
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\refint\Entitis.dll
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.pdb
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\ref\Entitis.dll
+C:\Users\user1\Documents\תכנות\API\פרויקטים\פרויקט גמר\Games projekt\Entitis\obj\Debug\net8.0\Entitis.csproj.AssemblyReference.cache
